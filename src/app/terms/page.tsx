@@ -27,7 +27,7 @@ export default function Terms() {
           <section>
             <h2 className="text-2xl font-bold text-white">The consulting engagement</h2>
             <p className="mt-3">
-              The public offer is embedded consulting starting at $5,000/month, by application. Work starts only after Danny accepts an application and you both agree in writing. That written agreement controls the scope, the term, and the fee. An open Q1 slot is an invitation to apply. It is not an acceptance of every application.
+              The public offer is two monthly tiers, by application: Core Deployment at $3,000/month and Fractional Revenue Architect at $7,500/month. Work starts only after Danny accepts an application and you both agree in writing. That written agreement controls the scope, the term, and the fee. An open Q1 slot is an invitation to apply. It is not an acceptance of every application.
             </p>
           </section>
           <section>

@@ -25,7 +25,7 @@ export function Navbar() {
             <Link
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-gray-300 hover:text-white"
+              className="text-sm font-medium text-zinc-100 hover:text-white"
             >
               {link.name}
             </Link>
@@ -58,7 +58,7 @@ export function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-lg font-medium text-gray-100"
+                className="text-lg font-medium text-zinc-100"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 {link.name}

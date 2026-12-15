@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Briefcase, Hammer, DollarSign, Code, ArrowUpRight } from "lucide-react";
 import { OfferCta } from "@/components/OfferCta";
+import { offerLine } from "@/lib/offer";
 import type { Metadata } from "next";
 
 // 1. Generate Static Params for pSEO
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
   }
   return {
     title: `${industry.name} notes`,
-    description: `Reference notes for ${industry.name}. hmu.ai is embedded consulting with Danny Torres, starting at $5,000/month.`,
+    description: `Reference notes for ${industry.name}. ${offerLine}`,
     alternates: { canonical: `/use-cases/${industry.slug}` },
   };
 }
@@ -63,11 +64,11 @@ export default async function IndustryPage({ params }: { params: Promise<{ indus
   return (
     <div className="w-full">
       {/* 1. Impactful Hero Section */}
-      <section className="relative w-full pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden border-b border-white/5">
+      <section className="relative w-full border-b border-white/5 pt-32 pb-20 md:pt-48 md:pb-32">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-900/15 rounded-full blur-[120px] -z-10 pointer-events-none"></div>
         
         <div className="container px-4 md:px-6 mx-auto text-center relative z-10">
-          <div className="flex flex-col items-center space-y-6">
+          <div className="flex w-full min-w-0 flex-col items-center space-y-6">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">Reference notes</p>
             <h1 className="max-w-5xl text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl">
               {industry.name}

@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "Danny Torres works embedded with a small number of businesses, building sales and operations systems. Engagements start at $5,000/month, by application.";
+  "Danny Torres works embedded with a small number of businesses, building sales and operations systems. Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hmu.ai"),

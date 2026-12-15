@@ -12,7 +12,7 @@ export function OfferCta({
     return (
       <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
         <p className="max-w-xl text-sm text-gray-400">
-          hmu.ai is embedded consulting for businesses, starting at $5,000/month, by application.
+          Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application.
         </p>
         <div className="flex flex-wrap gap-3">
           <Link
@@ -37,14 +37,14 @@ export function OfferCta({
       <h2 className="text-2xl font-bold tracking-tight text-white md:text-3xl">{heading}</h2>
       <p className="mx-auto mt-4 max-w-2xl text-gray-400">
         Danny Torres works embedded with a small number of clients on sales and operations systems.
-        Engagements start at $5,000/month, by application. Q1 client slots are open.
+        Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application. Q1 client slots are open.
       </p>
       <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
         <Link
           href="/contact"
           className="inline-flex h-12 items-center justify-center rounded-full bg-blue-600 px-6 text-sm font-bold text-white hover:bg-blue-500"
         >
-          Apply
+          Map Your Architecture
           <ArrowRight className="ml-2 h-4 w-4" />
         </Link>
         <Link

@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Contact",
   description:
-    "Apply to work with Danny Torres. Embedded consulting starts at $5,000/month. He is based in Houston and meets in person weekly when you are local.",
+    "Apply to work with Danny Torres. Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application.",
   path: "/contact",
 });
 
@@ -17,7 +17,7 @@ export default function Contact() {
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">Apply</p>
           <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-6xl">Contact Danny</h1>
           <p className="mt-6 text-lg leading-relaxed text-gray-300">
-            Tell him about the business and where bids, quotes, or follow-up get stuck. Q1 client slots are open. The engagement starts at $5,000/month.
+            Tell him about the business and where bids, quotes, or follow-up get stuck. Q1 client slots are open. Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application.
           </p>
         </div>
 

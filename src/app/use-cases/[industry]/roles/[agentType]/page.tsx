@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Briefcase, Hammer, DollarSign, Code, Target, ArrowUpRight } from "lucide-react";
 import { OfferCta } from "@/components/OfferCta";
+import { offerLine } from "@/lib/offer";
 import type { Metadata } from "next";
 
 const agentTypeData = {
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
 
   return {
     title: `${agentTypeInfo.name} notes for ${industry.name}`,
-    description: `Reference notes on ${agentTypeInfo.name.toLowerCase()} work for ${industry.name}. hmu.ai is embedded consulting, starting at $5,000/month.`,
+    description: `Reference notes on ${agentTypeInfo.name.toLowerCase()} work for ${industry.name}. ${offerLine}`,
     alternates: { canonical: `/use-cases/${industry.slug}/roles/${resolvedParams.agentType}` },
   };
 }

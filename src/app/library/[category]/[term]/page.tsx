@@ -62,7 +62,7 @@ export default async function TermPage({ params }: { params: Promise<{ category:
               <BookOpen className="h-5 w-5" />
               <span>{metadata.title}</span>
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+            <h1 className="mb-6 bg-gradient-to-r from-white to-zinc-200 bg-clip-text font-bold tracking-tight text-transparent">
               {termData.name}
             </h1>
           </div>

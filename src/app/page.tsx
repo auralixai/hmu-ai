@@ -9,16 +9,16 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="bg-black text-white">
-      <section className="relative overflow-hidden">
+      <section className="relative">
         <div className="pointer-events-none absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-blue-900/20 blur-[120px]" />
-        <div className="container relative mx-auto px-4 py-20 md:px-6 md:py-28">
-          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">
+        <div className="container relative mx-auto min-w-0 px-4 py-20 md:px-6 md:py-28">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-300">
             Houston
           </p>
-          <h1 className="mt-4 max-w-4xl text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl">
+          <h1 className="mt-4 max-w-4xl font-bold text-balance text-white">
             Automate, streamline, and strategize.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-300 md:text-xl">
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-100 md:text-xl">
             hmu.ai helps businesses that are falling behind on bids, quotes, and estimates.
             Speed to estimate and follow-up decide more deals than owners realize.
           </p>
@@ -73,16 +73,25 @@ export default function Home() {
             </p>
           </div>
           <div className="rounded-3xl border border-white/10 bg-zinc-950 p-8">
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-gray-500">Engagement</p>
-            <p className="mt-3 text-4xl font-bold tracking-tight">$5,000<span className="text-2xl text-gray-400">/month</span></p>
+            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-gray-500">By application</p>
+            <div className="mt-6 space-y-5">
+              <div>
+                <p className="text-sm text-gray-400">Core Deployment</p>
+                <p className="text-4xl font-bold tracking-tight">$3,000<span className="text-2xl text-gray-400">/month</span></p>
+              </div>
+              <div>
+                <p className="text-sm text-gray-400">Fractional Revenue Architect</p>
+                <p className="text-4xl font-bold tracking-tight">$7,500<span className="text-2xl text-gray-400">/month</span></p>
+              </div>
+            </div>
             <p className="mt-4 leading-relaxed text-gray-300">
-              Embedded consulting, starting at $5,000/month, by application. Q1 client slots are open. Danny works with a small number of clients at a time.
+              Both tiers are monthly and by application. Q1 client slots are open.
             </p>
             <Link
-              href="/pricing"
+              href="/contact"
               className="mt-6 inline-flex text-sm font-semibold text-blue-400 hover:text-blue-300"
             >
-              See the offer
+              Map Your Architecture
               <ArrowRight className="ml-1 h-4 w-4" />
             </Link>
           </div>

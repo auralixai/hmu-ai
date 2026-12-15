@@ -2,11 +2,12 @@ import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { dictionaryMetadata } from "../../data/dictionaries";
 import { pageMeta } from "@/lib/seo";
+import { offerLine } from "@/lib/offer";
 
 export const metadata = pageMeta({
   title: "Library",
   description:
-    "A free library of business and technology definitions from hmu.ai. The consulting engagement starts at $5,000/month, by application.",
+    `A free library of business and technology definitions from hmu.ai. ${offerLine}`,
   path: "/library",
 });
 

@@ -4,6 +4,7 @@ import { ArrowRight, Bot, Target, Users, Zap, Code, PenTool, TrendingUp, Buildin
 import { industries } from "../../data/industries";
 import { OfferCta } from "@/components/OfferCta";
 import { pageMeta } from "@/lib/seo";
+import { offerLine } from "@/lib/offer";
 
 const iconMap: Record<string, ComponentType<{ className?: string }>> = {
   "e-commerce": TrendingUp,
@@ -19,7 +20,7 @@ const iconMap: Record<string, ComponentType<{ className?: string }>> = {
 export const metadata = pageMeta({
   title: "Reference notes",
   description:
-    "Industry notes from hmu.ai. Danny Torres works embedded with businesses on sales and operations systems, starting at $5,000/month.",
+    `Industry notes from hmu.ai. ${offerLine}`,
   path: "/use-cases",
 });
 
@@ -31,7 +32,7 @@ export default function UseCasesPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">Reference</p>
           <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-6xl">Notes by industry</h1>
           <p className="mt-6 text-lg text-gray-300">
-            These pages are reference notes. The work hmu.ai sells is embedded consulting with Danny Torres, starting at $5,000/month, by application.
+            These pages are reference notes. The work hmu.ai sells is embedded consulting with Danny Torres. {offerLine}
           </p>
         </div>
 

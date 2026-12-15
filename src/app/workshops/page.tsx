@@ -19,7 +19,7 @@ export default function Workshops() {
           Danny Torres is based in Houston. When a client is local, he meets in person weekly as part of the embedded consulting engagement. There is no public seat for sale on this page.
         </p>
         <p className="mt-4 text-lg leading-relaxed text-gray-300">
-          The engagement starts at $5,000/month, by application. Q1 client slots are open.
+          Core Deployment is $3,000/month. Fractional Revenue Architect is $7,500/month. Both are by application. Q1 client slots are open.
         </p>
         <Link
           href="/contact"

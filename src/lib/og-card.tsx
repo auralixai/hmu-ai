@@ -64,7 +64,7 @@ export function OgCard() {
           marginTop: "18px",
         }}
       >
-        Embedded consulting for businesses. Starting at $5,000 a month.
+        Core Deployment $3,000/month. Fractional Revenue Architect $7,500/month.
       </div>
       <div
         style={{

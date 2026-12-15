@@ -4,6 +4,7 @@ import { ArrowLeft, CheckCircle2, Terminal, Network, MessageSquare, Target } fro
 import { getIndustryBySlug } from "@/data/industries";
 import { getAgentBySlug, agentUseCases } from "@/data/agents";
 import { OfferCta } from "@/components/OfferCta";
+import { offerLine } from "@/lib/offer";
 
 export async function generateStaticParams() {
   return agentUseCases.map((agent) => ({
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
 
   return {
     title: `${agentData.taskName} for ${industryData.name}`,
-    description: `Reference note on ${agentData.taskName} for ${industryData.name}. hmu.ai is embedded consulting with Danny Torres, starting at $5,000/month.`,
+    description: `Reference note on ${agentData.taskName} for ${industryData.name}. ${offerLine}`,
     alternates: {
       canonical: `/use-cases/${resolvedParams.industry}/roles/${resolvedParams.agentType}/${resolvedParams.agent}`,
     },
