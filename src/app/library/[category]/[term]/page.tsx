@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Share2, BookOpen, Quote } from "lucide-react";
+import { ArrowLeft, BookOpen, Quote } from "lucide-react";
 import { getDictionaryTerms, dictionaries, dictionaryMetadata } from "../../../../data/dictionaries";
+import { OfferCta } from "@/components/OfferCta";
 
 export async function generateStaticParams() {
   const params: { category: string; term: string }[] = [];
@@ -29,8 +30,9 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   }
 
   return {
-    title: `${termData.name} Definition & Meaning | ${metadata.title} | hmu.ai`,
-    description: `Learn the definition of ${termData.name} in the context of ${metadata.title.replace(' Dictionary', '')}. ${termData.definition.slice(0, 100)}...`,
+    title: `${termData.name}`,
+    description: `${termData.name}: ${termData.definition.slice(0, 140)}`,
+    alternates: { canonical: `/library/${resolvedParams.category}/${resolvedParams.term}` },
   };
 }
 
@@ -60,7 +62,7 @@ export default async function TermPage({ params }: { params: Promise<{ category:
               <BookOpen className="h-5 w-5" />
               <span>{metadata.title}</span>
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+            <h1 className="mb-6 bg-gradient-to-r from-white to-zinc-200 bg-clip-text font-bold tracking-tight text-transparent">
               {termData.name}
             </h1>
           </div>
@@ -116,19 +118,7 @@ export default async function TermPage({ params }: { params: Promise<{ category:
           )}
         </article>
 
-        <div className="mt-16 pt-8 border-t border-gray-800 flex flex-col md:flex-row items-center justify-between gap-6">
-          <p className="text-gray-500 text-sm">
-            Part of the hmu.ai extensive business and technology library.
-          </p>
-          <div className="flex gap-4">
-            <Link 
-              href="/#features" 
-              className="inline-flex h-10 items-center justify-center rounded-md bg-white px-6 text-sm font-bold text-black shadow transition-colors hover:bg-gray-200"
-            >
-              Start Building <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-          </div>
-        </div>
+        <OfferCta compact />
       </div>
     </div>
   );

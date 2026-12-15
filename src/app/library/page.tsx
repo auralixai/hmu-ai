@@ -1,6 +1,15 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { dictionaryMetadata } from "../../data/dictionaries";
+import { pageMeta } from "@/lib/seo";
+import { offerLine } from "@/lib/offer";
+
+export const metadata = pageMeta({
+  title: "Library",
+  description:
+    `A free library of business and technology definitions from hmu.ai. ${offerLine}`,
+  path: "/library",
+});
 
 export default function Library() {
   return (
@@ -10,8 +19,8 @@ export default function Library() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-6">
             hmu.ai <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Library</span>
           </h1>
-          <p className="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto">
-            Browse our comprehensive dictionaries to master the language of modern business and technology.
+          <p className="mx-auto max-w-2xl text-xl text-gray-400 md:text-2xl">
+            Definitions for sales, operations, and the tools around them. Free to read.
           </p>
         </div>
         

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowLeft, CheckCircle2, Terminal, Network, MessageSquare, Target } from "lucide-react";
 import { getIndustryBySlug } from "@/data/industries";
 import { getAgentBySlug, agentUseCases } from "@/data/agents";
+import { OfferCta } from "@/components/OfferCta";
+import { offerLine } from "@/lib/offer";
 
 export async function generateStaticParams() {
   return agentUseCases.map((agent) => ({
@@ -20,8 +22,11 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
   if (!agentData || !industryData) return { title: "Agent Not Found" };
 
   return {
-    title: `${agentData.taskName} AI Agent for ${industryData.name} | hmu.ai`,
-    description: `Deploy a hyper-focused ${agentData.agentType} AI agent for ${agentData.taskName} in the ${industryData.name} industry. Save hours every week.`,
+    title: `${agentData.taskName} for ${industryData.name}`,
+    description: `Reference note on ${agentData.taskName} for ${industryData.name}. ${offerLine}`,
+    alternates: {
+      canonical: `/use-cases/${resolvedParams.industry}/roles/${resolvedParams.agentType}/${resolvedParams.agent}`,
+    },
   };
 }
 
@@ -57,16 +62,14 @@ export default async function AgentPage({ params }: { params: Promise<{ industry
           <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full ${theme.bg} ${theme.text} text-sm font-bold mb-6 border ${theme.border} uppercase tracking-wider`}>
             <Target className="h-4 w-4" /> {agentData.agentType} Agent
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-6">
-            Hyper-Focused <span className={theme.text}>{agentData.taskName}</span> for {industryData.name}
+          <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
+            <span className={theme.text}>{agentData.taskName}</span> in {industryData.name}
           </h1>
-          <p className="text-xl text-gray-400 max-w-3xl">
-            Stop doing this manually. Deploy an autonomous {agentData.agentType} agent to handle {agentData.taskName.toLowerCase()} entirely in the background.
+          <p className="max-w-3xl text-xl text-gray-300">
+            A reference note on {agentData.taskName.toLowerCase()} for {industryData.name}.
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link href="/waitlist" className="inline-flex h-12 items-center justify-center rounded-md bg-white px-8 text-sm font-bold text-black shadow transition-colors hover:bg-gray-200">
-              Get Started
-            </Link>
+          <div className="mt-8">
+            <OfferCta compact />
           </div>
         </div>
 
@@ -77,7 +80,7 @@ export default async function AgentPage({ params }: { params: Promise<{ industry
             <section>
               <h2 className="text-2xl font-bold mb-6 flex items-center gap-3">
                 <Terminal className={`h-6 w-6 ${theme.text}`} /> 
-                Zero-Shot Command Setup
+                Example command
               </h2>
               <div className="bg-zinc-900 border border-gray-800 rounded-xl p-6 font-mono text-sm text-gray-300 leading-relaxed overflow-x-auto whitespace-pre-wrap">
                 {agentData.seoData.commandExample}
@@ -87,7 +90,7 @@ export default async function AgentPage({ params }: { params: Promise<{ industry
             {/* Benefits */}
             <section className="grid md:grid-cols-2 gap-12">
               <div>
-                <h2 className="text-2xl font-bold mb-6">Core Benefits & ROI</h2>
+                <h2 className="text-2xl font-bold mb-6">Notes</h2>
                 <ul className="space-y-4">
                   {agentData.seoData.benefits?.map((benefit, i) => (
                     <li key={i} className="flex gap-3 items-start text-gray-300">
@@ -139,8 +142,8 @@ export default async function AgentPage({ params }: { params: Promise<{ industry
           </div>
         ) : (
           <div className="text-center py-20 bg-zinc-950 border border-gray-800 rounded-2xl">
-            <h2 className="text-2xl font-bold text-gray-400">Detailed setup guide coming soon.</h2>
-            <p className="text-gray-500 mt-2">We are currently compiling the exact prompts and ROI data for this specialized agent.</p>
+            <h2 className="text-2xl font-bold text-gray-400">A longer note is not written yet.</h2>
+            <p className="mt-2 text-gray-500">The short entry above is what is published for this topic.</p>
           </div>
         )}
       </div>

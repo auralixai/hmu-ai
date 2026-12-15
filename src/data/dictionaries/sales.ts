@@ -394,7 +394,7 @@ export const salesTerms = [
     "slug": "crm-customer-relationship-management",
     "definition": "Technology for managing all your company's relationships and interactions with customers and potential customers.",
     "seoData": {
-      "detailedDescription": "CRM, or Customer Relationship Management, refers to a technology system designed to manage and analyze customer interactions and data throughout the customer lifecycle. Its primary goal is to improve business relationships with customers, assist in customer retention, and drive sales growth. A CRM system compiles customer data from a range of channels — including a company's website, telephone, email, live chat, social media, and marketing materials — into a centralized database, providing a comprehensive and holistic view of each customer.",
+      "detailedDescription": "CRM, or Customer Relationship Management, refers to a technology system designed to manage and analyze customer interactions and data throughout the customer lifecycle. Its primary goal is to improve business relationships with customers, assist in customer retention, and drive sales growth. A CRM system compiles customer data from a range of channels  -  including a company's website, telephone, email, live chat, social media, and marketing materials  -  into a centralized database, providing a comprehensive and holistic view of each customer.",
       "examples": [
         "A sales team uses Salesforce to track leads, manage opportunities, log calls, and automate follow-up emails.",
         "A marketing department employs HubSpot CRM to segment customer lists, run targeted email campaigns, and monitor campaign performance.",

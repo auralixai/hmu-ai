@@ -1,6 +1,15 @@
 import { NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
+// Checkout stays off. The site has no buy buttons.
+// Danny confirmed the two monthly prices. These amounts match the pricing page.
+// blueprint: 9700 ($97 one-time). Kept off the site. No download is delivered.
+// core: 300000 ($3,000/month)
+// fractional: 750000 ($7,500/month)
+// workshop: 99700 ($997 one-time). Kept off the site.
+// Leave CHECKOUT_ENABLED unset. Do not turn it on from the site.
+const CHECKOUT_ENABLED = process.env.CHECKOUT_ENABLED === "true";
+
 const plans: Record<string, any> = {
   blueprint: {
     name: 'The AI Sales Blueprint',
@@ -9,14 +18,15 @@ const plans: Record<string, any> = {
   },
   core: {
     name: 'Core Deployment',
-    amount: 250000,
-    mode: 'payment',
+    amount: 300000,
+    mode: 'subscription',
+    interval: 'month',
   },
   fractional: {
     name: 'Fractional Revenue Architect',
-    amount: 500000,
+    amount: 750000,
     mode: 'subscription',
-    interval: 'month'
+    interval: 'month',
   },
   workshop: {
     name: 'Executive Workshop (Houston)',
@@ -26,6 +36,16 @@ const plans: Record<string, any> = {
 };
 
 export async function POST(req: Request) {
+  if (!CHECKOUT_ENABLED) {
+    return NextResponse.json(
+      {
+        error:
+          "Checkout is off. Apply at /contact.",
+      },
+      { status: 403 },
+    );
+  }
+
   try {
     const { planId } = await req.json();
     const plan = plans[planId];
@@ -59,8 +79,8 @@ export async function POST(req: Request) {
         },
       ],
       mode: plan.mode,
-      success_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/?success=true`,
-      cancel_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/`,
+      success_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/checkout/success`,
+      cancel_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/pricing`,
     });
 
     return NextResponse.json({ url: session.url });

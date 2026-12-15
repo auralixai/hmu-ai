@@ -64,8 +64,8 @@ export default function MissionControl() {
   const activeLogs = activeTab === 'Overview' ? logs : logs.filter(t => t.agent === activeTab || t.agent === 'Overview');
 
   return (
-    <div className="flex min-h-screen bg-black text-white font-sans">
-      <aside className="w-64 border-r border-gray-800 p-4 flex flex-col gap-4">
+    <div className="flex min-h-screen flex-col bg-black font-sans text-white md:flex-row">
+      <aside className="flex w-full flex-col gap-4 border-b border-gray-800 p-4 md:w-64 md:border-b-0 md:border-r">
         <Link href="/" className="flex items-center gap-2 px-2 py-4 hover:opacity-80 transition-opacity">
           <Bot className="h-6 w-6 text-blue-500" />
           <span className="font-bold text-lg">Mission Control</span>
@@ -89,7 +89,7 @@ export default function MissionControl() {
         </nav>
       </aside>
 
-      <main className="flex-1 p-8 flex flex-col h-screen overflow-hidden">
+      <main className="flex min-w-0 flex-1 flex-col overflow-x-clip p-4 md:h-screen md:overflow-hidden md:p-8">
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-3xl font-bold">{activeTab} Dashboard</h1>
           <div className="px-3 py-1 bg-green-500/10 text-green-500 rounded-full text-sm border border-green-500/20 flex items-center gap-2">

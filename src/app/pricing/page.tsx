@@ -1,135 +1,89 @@
-"use client";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { pageMeta } from "@/lib/seo";
+import { offerLine } from "@/lib/offer";
 
-import { useState } from "react";
-import { ArrowRight, CheckCircle } from "lucide-react";
+export const metadata = pageMeta({
+  title: "Embedded consulting",
+  description: `${offerLine} Q1 client slots are open. Houston, in person weekly when you are local.`,
+  path: "/pricing",
+});
 
 const tiers = [
   {
-    id: "blueprint",
-    name: "The AI Sales Blueprint",
-    price: "$97",
-    period: "",
-    description: "Downloadable vault of OpenClaw system prompts and architectural maps for specific niches.",
-    popular: false,
-    features: [
-      "OpenClaw System Prompts",
-      "Niche Architectural Maps",
-      "Immediate Download",
-      "Lifetime Updates"
-    ],
-    buttonText: "Get The Blueprint",
-  },
-  {
-    id: "core",
     name: "Core Deployment",
     price: "$3,000",
-    period: "/mo",
-    description: "Done-for-you installation of a specific pipeline on a headless server.",
-    popular: true,
-    features: [
-      "Custom Pipeline Installation",
-      "Headless Server Setup",
-      "Strategy Mapping Call",
-      "1-on-1 Onboarding",
-      "30 Days of Tuning"
-    ],
-    buttonText: "Map Your Architecture",
+    detail: "Monthly. By application.",
+    cta: "Map Your Architecture",
+    featured: true,
   },
   {
-    id: "fractional",
     name: "Fractional Revenue Architect",
     price: "$7,500",
-    period: "/mo",
-    description: "High-level VP of Sales strategy + full digital workforce deployment and maintenance.",
-    popular: false,
-    features: [
-      "All Core Deployment Features",
-      "High-Level VP of Sales Strategy",
-      "Full Workforce Maintenance",
-      "Priority 24/7 Adjustments",
-      "Monthly Strategy Briefings"
-    ],
-    buttonText: "Apply Now",
-  }
+    detail: "Monthly. By application.",
+    cta: "Apply",
+    featured: false,
+  },
+];
+
+const points = [
+  "Danny works inside the business on sales and operations systems.",
+  "The focus is bids, quotes, estimates, and the follow-up after them.",
+  "He takes a small number of clients at a time.",
+  "He is based in Houston and meets in person weekly when you are local.",
+  "You start by applying. Danny replies by email.",
 ];
 
 export default function Pricing() {
-  const [loadingId, setLoadingId] = useState<string | null>(null);
-
-  const handleCheckout = async (planId: string) => {
-    try {
-      setLoadingId(planId);
-      const res = await fetch("/api/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ planId }),
-      });
-      const data = await res.json();
-      if (data.url) {
-        window.location.href = data.url;
-      }
-    } catch (err) {
-      console.error(err);
-    } finally {
-      setLoadingId(null);
-    }
-  };
-
   return (
-    <div className="min-h-screen bg-black text-white py-32">
-      <div className="container px-4 md:px-6 mx-auto">
-        <div className="text-center mb-24">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter mb-6">
-            Choose Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">Deployment</span>
-          </h1>
-          <p className="text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto">
-            From DIY architectural blueprints to a fully managed, fractional VP of Sales digital workforce.
-          </p>
-        </div>
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+    <div className="bg-black text-white">
+      <div className="container mx-auto max-w-5xl px-4 py-20 md:px-6">
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-400">Offer</p>
+        <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-6xl">
+          Embedded consulting
+        </h1>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-300">
+          Two monthly tiers. Both are by application. Q1 client slots are open.
+        </p>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
           {tiers.map((tier) => (
-            <div 
+            <div
               key={tier.name}
-              className={`relative flex flex-col p-8 border border-gray-800 rounded-3xl bg-zinc-950 hover:border-blue-500/50 hover:shadow-[0_0_40px_-10px_rgba(59,130,246,0.15)] transition-all duration-300 group ${tier.popular ? 'ring-2 ring-blue-500/30 scale-[1.02] bg-zinc-900' : ''}`}
+              className={`flex flex-col rounded-3xl border p-8 ${
+                tier.featured
+                  ? "border-blue-500/40 bg-zinc-900"
+                  : "border-white/10 bg-zinc-950"
+              }`}
             >
-              {tier.popular && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-blue-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-                  Most Popular
-                </div>
-              )}
-              <div className="text-center mb-8">
-                <h2 className="text-2xl font-bold mb-4 text-white">{tier.name}</h2>
-                <div className="mb-4">
-                  <span className="text-4xl md:text-5xl font-extrabold text-white">
-                    {tier.price}
-                  </span>
-                  <span className="text-gray-500 ml-1 font-medium">{tier.period}</span>
-                </div>
-                <p className="text-gray-400 text-sm leading-relaxed">{tier.description}</p>
-              </div>
-              <ul className="space-y-4 mb-10 flex-1">
-                {tier.features.map((feature) => (
-                  <li key={feature} className="flex items-start gap-3 text-gray-300 text-sm">
-                    <CheckCircle className="h-5 w-5 text-blue-500 flex-shrink-0 mt-0.5" />
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
-              <button
-                onClick={() => handleCheckout(tier.id)}
-                disabled={loadingId === tier.id}
-                className={`w-full flex items-center justify-center h-14 rounded-xl font-bold transition-all duration-200 ${
-                  tier.popular
-                    ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-500/25'
-                    : 'bg-white text-black hover:bg-gray-200'
-                } disabled:opacity-50`}
+              <h2 className="text-2xl font-bold">{tier.name}</h2>
+              <p className="mt-6 text-5xl font-bold tracking-tight">
+                {tier.price}
+                <span className="text-2xl font-medium text-gray-400">/month</span>
+              </p>
+              <p className="mt-3 text-sm text-gray-400">{tier.detail}</p>
+              <Link
+                href="/contact"
+                className={`mt-8 inline-flex h-12 items-center justify-center rounded-full px-6 text-sm font-bold ${
+                  tier.featured
+                    ? "bg-blue-600 text-white hover:bg-blue-500"
+                    : "bg-white text-black hover:bg-gray-200"
+                }`}
               >
-                {loadingId === tier.id ? "Loading..." : tier.buttonText}
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </button>
+                {tier.cta}
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
             </div>
           ))}
         </div>
+
+        <ul className="mt-10 space-y-4">
+          {points.map((point) => (
+            <li key={point} className="rounded-2xl border border-white/10 bg-zinc-950 px-5 py-4 text-gray-200">
+              {point}
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );
