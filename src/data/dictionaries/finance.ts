@@ -483,7 +483,7 @@ export const financeTerms = [
     "slug": "diversification",
     "definition": "A risk management strategy that mixes a wide variety of investments within a portfolio.",
     "seoData": {
-      "detailedDescription": "Diversification is a fundamental risk management strategy employed in investment portfolios, designed to reduce volatility and enhance long-term returns by spreading investments across a wide array of assets. The core principle is famously summarized as \"don't put all your eggs in one basket.\" By mixing different types of investments—such as stocks, bonds, real estate, and commodities—and further spreading them across various industries, geographies, and company sizes, an investor aims to mitigate the impact of poor performance from any single asset or sector.",
+      "detailedDescription": "Diversification is a fundamental risk management strategy employed in investment portfolios, designed to reduce volatility and enhance long-term returns by spreading investments across a wide array of assets. The core principle is famously summarized as \"don't put all your eggs in one basket.\" By mixing different types of investments - such as stocks, bonds, real estate, and commodities - and further spreading them across various industries, geographies, and company sizes, an investor aims to mitigate the impact of poor performance from any single asset or sector.",
       "examples": [
         "An investor holds a portfolio composed of large-cap stocks, government bonds, a real estate investment trust (REIT), and a small allocation to gold.",
         "A mutual fund diversifies its holdings by investing in companies from various sectors like healthcare, technology, consumer staples, and financials.",
@@ -555,7 +555,7 @@ export const financeTerms = [
     "slug": "escrow",
     "definition": "A legal arrangement in which a third party holds money or property until a particular condition has been met.",
     "seoData": {
-      "detailedDescription": "Escrow represents a pivotal legal arrangement designed to foster trust and mitigate risk in complex transactions by employing a neutral third party. This third party, known as the escrow agent, holds assets—be it money, property, or documents—until all pre-agreed conditions between the primary transacting parties have been meticulously fulfilled. Its core purpose is to ensure that neither party is disadvantaged by prematurely releasing assets or services before their counterpart has met their obligations, thereby providing a secure interim holding solution.",
+      "detailedDescription": "Escrow represents a pivotal legal arrangement designed to foster trust and mitigate risk in complex transactions by employing a neutral third party. This third party, known as the escrow agent, holds assets - be it money, property, or documents - until all pre-agreed conditions between the primary transacting parties have been meticulously fulfilled. Its core purpose is to ensure that neither party is disadvantaged by prematurely releasing assets or services before their counterpart has met their obligations, thereby providing a secure interim holding solution.",
       "examples": [
         "A buyer's funds for a house are held in escrow until the property deed is officially transferred",
         "A software company places its source code in escrow for clients to access if the company ceases operations",
@@ -1778,7 +1778,7 @@ export const financeTerms = [
     "slug": "adjustable-rate-mortgage-arm",
     "definition": "A type of mortgage in which the interest rate applied on the outstanding balance varies throughout the life of the loan.",
     "seoData": {
-      "detailedDescription": "An Adjustable-Rate Mortgage (ARM) is a type of home loan where the interest rate on the outstanding balance is not fixed but can change over the life of the loan. ARMs typically begin with an initial period during which the interest rate is fixed, often for 3, 5, 7, or 10 years. After this initial period, the rate adjusts periodically—usually annually—based on a predetermined financial index plus a lender-specified margin.",
+      "detailedDescription": "An Adjustable-Rate Mortgage (ARM) is a type of home loan where the interest rate on the outstanding balance is not fixed but can change over the life of the loan. ARMs typically begin with an initial period during which the interest rate is fixed, often for 3, 5, 7, or 10 years. After this initial period, the rate adjusts periodically - usually annually - based on a predetermined financial index plus a lender-specified margin.",
       "examples": [
         "A borrower takes out a 5/1 ARM, meaning their interest rate is fixed for the first five years, then adjusts annually based on the LIBOR index plus 2%",
         "A homeowner choosing an ARM because they anticipate selling their house within the 7-year fixed-rate period, hoping to benefit from lower initial rates",

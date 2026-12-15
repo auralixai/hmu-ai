@@ -411,7 +411,7 @@ export const acronymsTerms: Term[] = [
     definition: 'Conversion Rate Optimization. The process of increasing the percentage of website visitors who take a desired action.',
     slug: 'cro',
     seoData: {
-      detailedDescription: 'CRO is the systematic process of increasing the percentage of website visitors who perform a specific action—such as filling out a form, making a purchase, or signing up for a trial. It involves understanding how users move through your site.',
+      detailedDescription: 'CRO is the systematic process of increasing the percentage of website visitors who perform a specific action - such as filling out a form, making a purchase, or signing up for a trial. It involves understanding how users move through your site.',
       examples: [
         'Running an A/B test on a landing page headline to see which drives more signups',
         'Removing unnecessary form fields to reduce friction and increase conversion',
@@ -1321,7 +1321,7 @@ export const acronymsTerms: Term[] = [
     definition: 'User Experience. A person\'s emotions and attitudes about using a product or system.',
     slug: 'ux',
     seoData: {
-      detailedDescription: 'UX encompasses all aspects of a person\'s interaction with a company, its services, and its products. While UI focuses on the visual, UX focuses on the "feel" and usability—is the product useful, easy to use, and satisfying?',
+      detailedDescription: 'UX encompasses all aspects of a person\'s interaction with a company, its services, and its products. While UI focuses on the visual, UX focuses on the "feel" and usability - is the product useful, easy to use, and satisfying?',
       examples: [
         'Improving UX by reducing the number of steps in a checkout process',
         'Conducting user interviews to understand the "Pain Points" in the current UX',

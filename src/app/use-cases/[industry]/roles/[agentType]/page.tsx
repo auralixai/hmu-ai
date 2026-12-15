@@ -2,7 +2,8 @@ import { agentUseCases } from "@/data/agents";
 import { industries } from "@/data/industries";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, Briefcase, Hammer, DollarSign, Code, Target, ArrowUpRight } from "lucide-react";
+import { Briefcase, Hammer, DollarSign, Code, Target, ArrowUpRight } from "lucide-react";
+import { OfferCta } from "@/components/OfferCta";
 import type { Metadata } from "next";
 
 const agentTypeData = {
@@ -43,8 +44,9 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
   }
 
   return {
-    title: `${agentTypeInfo.name} Agents for ${industry.name} | hmu.ai`,
-    description: `Browse specialized ${agentTypeInfo.name} AI agents for the ${industry.name} industry. ${agentTypeInfo.description}`,
+    title: `${agentTypeInfo.name} notes for ${industry.name}`,
+    description: `Reference notes on ${agentTypeInfo.name.toLowerCase()} work for ${industry.name}. hmu.ai is embedded consulting, starting at $5,000/month.`,
+    alternates: { canonical: `/use-cases/${industry.slug}/roles/${resolvedParams.agentType}` },
   };
 }
 
@@ -76,11 +78,11 @@ export default async function AgentTypePage({ params }: { params: Promise<{ indu
                <Icon className={`h-8 w-8 ${theme.text}`} />
              </div>
           </div>
-          <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl mb-4 text-white">
-            {agentTypeInfo.name} Agents
+          <h1 className="mb-4 text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
+            {agentTypeInfo.name} notes
           </h1>
-          <p className="text-lg text-gray-400 max-w-3xl mx-auto">
-            Specialized <strong className={theme.text}>{agentTypeInfo.name}</strong> agents designed for the <strong className="text-white">{industry.name}</strong> industry. {agentTypeInfo.description}
+          <p className="mx-auto max-w-3xl text-lg text-gray-300">
+            Reference notes for <strong className="text-white">{industry.name}</strong>. {agentTypeInfo.description}
           </p>
           <div className="mt-8 text-sm">
              <Link href={`/use-cases/${industry.slug}`} className="text-gray-500 hover:text-white transition-colors flex items-center justify-center gap-2 group">
@@ -106,12 +108,17 @@ export default async function AgentTypePage({ params }: { params: Promise<{ indu
                   </div>
                   <p className="text-gray-400 text-sm leading-relaxed flex-1 mb-6">{agent.taskName}</p>
                   <div className="flex items-center justify-end text-xs font-semibold text-gray-500 group-hover:text-white transition-colors mt-auto">
-                    View Agent Details <ArrowUpRight className="ml-1 h-4 w-4" />
+                    Read the note <ArrowUpRight className="ml-1 h-4 w-4" />
                   </div>
                 </div>
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+      <section className="border-t border-white/5 bg-zinc-950 py-16">
+        <div className="container mx-auto px-4 md:px-6">
+          <OfferCta />
         </div>
       </section>
     </div>

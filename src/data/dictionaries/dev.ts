@@ -428,7 +428,7 @@ export const devTerms = [
     "slug": "docker",
     "definition": "A platform for developing, shipping, and running applications in containers.",
     "seoData": {
-      "detailedDescription": "Docker is a leading platform that utilizes operating-system-level virtualization to develop, ship, and run applications in lightweight, portable units called containers. Unlike traditional virtual machines that virtualize an entire hardware stack, Docker containers share the host OS kernel, making them significantly more efficient in terms of resource usage and startup time. Each container packages an application and all its dependencies—code, runtime, system tools, system libraries, and settings—ensuring it runs consistently across any environment.",
+      "detailedDescription": "Docker is a leading platform that utilizes operating-system-level virtualization to develop, ship, and run applications in lightweight, portable units called containers. Unlike traditional virtual machines that virtualize an entire hardware stack, Docker containers share the host OS kernel, making them significantly more efficient in terms of resource usage and startup time. Each container packages an application and all its dependencies - code, runtime, system tools, system libraries, and settings - ensuring it runs consistently across any environment.",
       "examples": [
         "Packaging a Python web application with its dependencies into a Docker image",
         "Running multiple microservices, each in its own Docker container, on a single server",
@@ -536,7 +536,7 @@ export const devTerms = [
     "slug": "frontend",
     "definition": "The client-side of an application, what the user interacts with directly.",
     "seoData": {
-      "detailedDescription": "The frontend refers to the client-side of a software application or website—everything that a user sees and directly interacts with. It encompasses the user interface (UI) and user experience (UX) design, including elements like layouts, typography, colors, images, interactive forms, buttons, and navigation menus. Frontend development is critical for creating intuitive, responsive, and visually appealing applications, ensuring a seamless and engaging experience for the end-user.",
+      "detailedDescription": "The frontend refers to the client-side of a software application or website - everything that a user sees and directly interacts with. It encompasses the user interface (UI) and user experience (UX) design, including elements like layouts, typography, colors, images, interactive forms, buttons, and navigation menus. Frontend development is critical for creating intuitive, responsive, and visually appealing applications, ensuring a seamless and engaging experience for the end-user.",
       "examples": [
         "The graphical user interface of a social media website, including the news feed and profile pages",
         "The interactive forms and shopping cart on an e-commerce checkout page",

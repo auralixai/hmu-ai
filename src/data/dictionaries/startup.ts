@@ -343,7 +343,7 @@ export const startupTerms = [
     "slug": "dilution",
     "definition": "A reduction in the ownership percentage of a share of stock caused by the issuance of new shares.",
     "seoData": {
-      "detailedDescription": "Dilution, in the context of business and finance, refers to the reduction in the ownership percentage of an existing shareholder's stock due to the issuance of new shares. When a company issues additional shares—whether to raise capital in a new funding round, compensate employees with stock options, or facilitate an acquisition—the total number of outstanding shares increases. Consequently, each existing share represents a smaller percentage of the company's total equity, even if the absolute number of shares owned by an individual remains unchanged.",
+      "detailedDescription": "Dilution, in the context of business and finance, refers to the reduction in the ownership percentage of an existing shareholder's stock due to the issuance of new shares. When a company issues additional shares - whether to raise capital in a new funding round, compensate employees with stock options, or facilitate an acquisition - the total number of outstanding shares increases. Consequently, each existing share represents a smaller percentage of the company's total equity, even if the absolute number of shares owned by an individual remains unchanged.",
       "examples": [
         "A founder initially owns 100% of their company. After a seed round where new shares are issued to investors, their ownership percentage might drop to 70%, even though their original share count hasn't changed.",
         "An employee's 1% ownership stake is diluted to 0.8% after the company completes a Series B funding round, which significantly increases the total number of shares outstanding to accommodate new investors.",
@@ -553,7 +553,7 @@ export const startupTerms = [
     "slug": "growth-hacking",
     "definition": "Strategies focused solely on growth, often used by early-stage startups to get massive growth in a short time.",
     "seoData": {
-      "detailedDescription": "Growth Hacking refers to a methodology that employs creative, low-cost strategies to help businesses acquire and retain as many customers as possible. Primarily adopted by early-stage startups with limited resources, this approach prioritizes rapid experimentation across marketing channels and product development to identify the most efficient ways to drive explosive, scalable growth. It diverges from traditional marketing by focusing relentlessly on the entire customer lifecycle—acquisition, activation, retention, revenue, and referral—and by embedding growth into the product itself.",
+      "detailedDescription": "Growth Hacking refers to a methodology that employs creative, low-cost strategies to help businesses acquire and retain as many customers as possible. Primarily adopted by early-stage startups with limited resources, this approach prioritizes rapid experimentation across marketing channels and product development to identify the most efficient ways to drive explosive, scalable growth. It diverges from traditional marketing by focusing relentlessly on the entire customer lifecycle - acquisition, activation, retention, revenue, and referral - and by embedding growth into the product itself.",
       "examples": [
         "Dropbox offering extra storage space for referring new users",
         "Hotmail automatically adding \"P.S. Get Your Free Email at Hotmail\" to every outgoing email",
@@ -1132,7 +1132,7 @@ export const startupTerms = [
     "slug": "solopreneur",
     "definition": "An entrepreneur who works alone, running their business single-handedly.",
     "seoData": {
-      "detailedDescription": "A solopreneur is an entrepreneur who single-handedly conceives, builds, and operates their business without employees or a co-founding team. Unlike a freelancer who primarily sells their time or specific skills to clients, a solopreneur focuses on creating a sustainable business structure, product, or service that can often scale to generate passive income or leverage automation, even if they remain the sole operator. This individual takes on all the roles and responsibilities—from ideation, product development, and marketing to sales, customer service, and administration—driving every aspect of their venture independently.",
+      "detailedDescription": "A solopreneur is an entrepreneur who single-handedly conceives, builds, and operates their business without employees or a co-founding team. Unlike a freelancer who primarily sells their time or specific skills to clients, a solopreneur focuses on creating a sustainable business structure, product, or service that can often scale to generate passive income or leverage automation, even if they remain the sole operator. This individual takes on all the roles and responsibilities - from ideation, product development, and marketing to sales, customer service, and administration - driving every aspect of their venture independently.",
       "examples": [
         "A freelance graphic designer incorporates their business, builds a portfolio website, handles all client acquisition, project management, and invoicing entirely on their own",
         "A content creator launches an online course platform, manages all course development, marketing through social media, sales, and student support without hiring any staff",
@@ -1189,7 +1189,7 @@ export const startupTerms = [
     "slug": "synergy",
     "definition": "The interaction of elements that when combined produce a total effect that is greater than the sum of the individual elements.",
     "seoData": {
-      "detailedDescription": "Synergy is a powerful concept describing the interaction or cooperation of two or more organizations, substances, or other agents to produce a combined effect greater than the sum of their separate effects. In a business context, it signifies that when different elements—be it teams, companies, departments, or even technologies—are brought together and effectively integrated, the resulting outcome is superior, more efficient, or more impactful than what each element could achieve independently. It embodies the \"1 + 1 = 3\" principle, where complementary strengths, resources, and perspectives lead to enhanced value creation and competitive advantage.",
+      "detailedDescription": "Synergy is a powerful concept describing the interaction or cooperation of two or more organizations, substances, or other agents to produce a combined effect greater than the sum of their separate effects. In a business context, it signifies that when different elements - be it teams, companies, departments, or even technologies - are brought together and effectively integrated, the resulting outcome is superior, more efficient, or more impactful than what each element could achieve independently. It embodies the \"1 + 1 = 3\" principle, where complementary strengths, resources, and perspectives lead to enhanced value creation and competitive advantage.",
       "examples": [
         "When two companies merge, combining their complementary product lines and distribution networks, they achieve a significantly larger market share and customer base than either could have attained alone",
         "A marketing team and a product development team collaborate closely from the initial ideation phase, resulting in a product launch that perfectly aligns with market needs and is accompanied by a highly compelling, integrated message",
@@ -1299,9 +1299,9 @@ export const startupTerms = [
   {
     "name": "User Interface (UI)",
     "slug": "user-interface-ui",
-    "definition": "The series of screens, pages, and visual elements—like buttons and icons—that you use to interact with a device.",
+    "definition": "The series of screens, pages, and visual elements - like buttons and icons - that you use to interact with a device.",
     "seoData": {
-      "detailedDescription": "User Interface (UI) refers to the specific series of screens, pages, visual elements, and interactive components—such as buttons, icons, typography, and color schemes—that a user employs to interact with a digital device or software. It is the tangible point of contact through which users engage with a system, providing the visual and interactive layers that enable them to input information, receive feedback, and navigate functionalities. A well-designed UI is intuitive, aesthetically pleasing, and consistent, ensuring that the user can understand and operate the system effectively.",
+      "detailedDescription": "User Interface (UI) refers to the specific series of screens, pages, visual elements, and interactive components - such as buttons, icons, typography, and color schemes - that a user employs to interact with a digital device or software. It is the tangible point of contact through which users engage with a system, providing the visual and interactive layers that enable them to input information, receive feedback, and navigate functionalities. A well-designed UI is intuitive, aesthetically pleasing, and consistent, ensuring that the user can understand and operate the system effectively.",
       "examples": [
         "The layout of a mobile app's home screen, including the placement of icons and menus",
         "The color palette, fonts, and button styles used consistently across a company's website",

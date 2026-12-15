@@ -595,7 +595,7 @@ export const marketingTerms = [
     "slug": "customer-acquisition-cost-cac",
     "definition": "The cost associated with convincing a customer to buy a product/service.",
     "seoData": {
-      "detailedDescription": "Customer Acquisition Cost (CAC) is a critical business metric representing the total expenditure a company incurs to acquire a new customer. It encompasses all sales and marketing expenses—including advertising spend, salaries of marketing and sales teams, software costs, and overheads—divided by the number of new customers acquired over a specific period. Understanding CAC is fundamental for assessing the financial viability and scalability of a business model, as it directly impacts profitability and growth potential.",
+      "detailedDescription": "Customer Acquisition Cost (CAC) is a critical business metric representing the total expenditure a company incurs to acquire a new customer. It encompasses all sales and marketing expenses - including advertising spend, salaries of marketing and sales teams, software costs, and overheads - divided by the number of new customers acquired over a specific period. Understanding CAC is fundamental for assessing the financial viability and scalability of a business model, as it directly impacts profitability and growth potential.",
       "examples": [
         "A subscription box service spends $50,000 on marketing and sales in a month and acquires 1,000 new subscribers, resulting in a CAC of $50.",
         "A software startup invests $200,000 in its sales team, digital ads, and content marketing over a quarter, acquiring 200 new enterprise clients, making its CAC $1,000."
@@ -646,7 +646,7 @@ export const marketingTerms = [
     "slug": "customer-relationship-management-crm",
     "definition": "Technology for managing all your company's relationships and interactions with customers and potential customers.",
     "seoData": {
-      "detailedDescription": "Customer Relationship Management (CRM) refers to the technology and strategies companies use to manage and analyze customer interactions and data throughout the customer lifecycle. More than just a software tool, CRM is a comprehensive approach designed to improve business relationships with current and potential customers. A CRM system centralizes customer data from various touchpoints—including websites, phone calls, email, social media, and live chat—into a single, accessible database, enabling sales, marketing, and customer service teams to work cohesively and efficiently.",
+      "detailedDescription": "Customer Relationship Management (CRM) refers to the technology and strategies companies use to manage and analyze customer interactions and data throughout the customer lifecycle. More than just a software tool, CRM is a comprehensive approach designed to improve business relationships with current and potential customers. A CRM system centralizes customer data from various touchpoints - including websites, phone calls, email, social media, and live chat - into a single, accessible database, enabling sales, marketing, and customer service teams to work cohesively and efficiently.",
       "examples": [
         "A sales team uses Salesforce CRM to track leads, manage opportunities, log communications, and schedule follow-ups with potential clients.",
         "A small business uses HubSpot CRM to store customer contact information, send automated marketing emails, and manage customer service inquiries through a ticketing system."
@@ -732,7 +732,7 @@ export const marketingTerms = [
     "slug": "earned-media",
     "definition": "Publicity gained through promotional efforts other than paid media advertising.",
     "seoData": {
-      "detailedDescription": "Earned media refers to publicity gained through promotional efforts other than paid advertising. It's essentially \"organic\" exposure that a brand, product, or service receives as a result of positive word-of-mouth, editorial coverage, or viral content. Unlike advertising campaigns where a company pays for placement, earned media is generated when third parties—such as journalists, bloggers, influencers, or satisfied customers—voluntarily share or discuss a brand, lending it significant credibility and trust.",
+      "detailedDescription": "Earned media refers to publicity gained through promotional efforts other than paid advertising. It's essentially \"organic\" exposure that a brand, product, or service receives as a result of positive word-of-mouth, editorial coverage, or viral content. Unlike advertising campaigns where a company pays for placement, earned media is generated when third parties - such as journalists, bloggers, influencers, or satisfied customers - voluntarily share or discuss a brand, lending it significant credibility and trust.",
       "examples": [
         "A tech blogger reviewing a new smartphone model in a positive light",
         "A news outlet featuring a company's innovative sustainable initiative",
@@ -930,7 +930,7 @@ export const marketingTerms = [
     "slug": "growth-hacking",
     "definition": "A process of rapid experimentation across marketing funnel, product development, sales segments, and other areas of the business to identify the most efficient ways to grow a business.",
     "seoData": {
-      "detailedDescription": "Growth Hacking is a systematic, data-driven methodology focused on rapid experimentation across various business functions—including product development, marketing, sales, and customer experience—to identify the most efficient and scalable strategies for business growth. Originating in startups, it prioritizes quick iterations, measurable outcomes, and a lean approach to find unconventional, cost-effective methods for acquiring and retaining users. Unlike traditional marketing, growth hacking is intensely focused on the entire user funnel, from acquisition to activation, retention, revenue, and referral (AARRR), constantly seeking viral loops and exponential expansion.",
+      "detailedDescription": "Growth Hacking is a systematic, data-driven methodology focused on rapid experimentation across various business functions - including product development, marketing, sales, and customer experience - to identify the most efficient and scalable strategies for business growth. Originating in startups, it prioritizes quick iterations, measurable outcomes, and a lean approach to find unconventional, cost-effective methods for acquiring and retaining users. Unlike traditional marketing, growth hacking is intensely focused on the entire user funnel, from acquisition to activation, retention, revenue, and referral (AARRR), constantly seeking viral loops and exponential expansion.",
       "examples": [
         "Dropbox offering extra storage space to users who referred new sign-ups, creating a viral referral loop",
         "Airbnb's early strategy of cross-posting listings to Craigslist to tap into a wider audience",

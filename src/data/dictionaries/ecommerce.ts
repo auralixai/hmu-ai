@@ -1096,7 +1096,7 @@ export const ecommerceTerms = [
     "slug": "payment-processor",
     "definition": "A company aimed at handling transactions from various channels such as credit cards and debit cards for merchant acquiring banks.",
     "seoData": {
-      "detailedDescription": "A Payment Processor is the crucial intermediary in financial transactions, facilitating the secure exchange of funds between a customer, their bank (the issuing bank), and a merchant's bank (the acquiring bank). When a customer initiates a payment—whether via credit card, debit card, or other digital methods—the processor swiftly handles the authorization, clearing, and settlement of these funds. This involves verifying card details, checking for sufficient funds, and ensuring the transaction adheres to security standards like PCI DSS, all typically in a matter of seconds.",
+      "detailedDescription": "A Payment Processor is the crucial intermediary in financial transactions, facilitating the secure exchange of funds between a customer, their bank (the issuing bank), and a merchant's bank (the acquiring bank). When a customer initiates a payment - whether via credit card, debit card, or other digital methods - the processor swiftly handles the authorization, clearing, and settlement of these funds. This involves verifying card details, checking for sufficient funds, and ensuring the transaction adheres to security standards like PCI DSS, all typically in a matter of seconds.",
       "examples": [
         "Stripe",
         "PayPal",
@@ -1386,7 +1386,7 @@ export const ecommerceTerms = [
     "slug": "showrooming",
     "definition": "The practice of visiting a shop or shops in order to examine a product before buying it online at a lower price.",
     "seoData": {
-      "detailedDescription": "Showrooming is a consumer behavior where individuals visit a physical retail store to examine a product in person—to touch, feel, try on, or test it—but ultimately purchase that product online, often from a competitor, at a lower price, or for greater convenience. This practice highlights the growing disconnect between the sensory experience offered by brick-and-mortar stores and the price competitiveness or accessibility of online retailers. Consumers leverage the physical store for product evaluation, while completing the transaction elsewhere.",
+      "detailedDescription": "Showrooming is a consumer behavior where individuals visit a physical retail store to examine a product in person - to touch, feel, try on, or test it - but ultimately purchase that product online, often from a competitor, at a lower price, or for greater convenience. This practice highlights the growing disconnect between the sensory experience offered by brick-and-mortar stores and the price competitiveness or accessibility of online retailers. Consumers leverage the physical store for product evaluation, while completing the transaction elsewhere.",
       "examples": [
         "A consumer visits a local electronics store to try out the latest smartphone model, then buys it from an online retailer that offers a lower price.",
         "Someone shops for running shoes at a sports goods store, trying on several pairs to find the perfect fit, but later orders them from a cheaper online outlet.",
@@ -1698,7 +1698,7 @@ export const ecommerceTerms = [
     "slug": "user-generated-content-ugc",
     "definition": "Any form of content, such as images, videos, text, and audio, that has been posted by users on online platforms.",
     "seoData": {
-      "detailedDescription": "User Generated Content (UGC) refers to any form of content — including images, videos, text, reviews, and audio — that has been created and publicly shared by users, customers, or fans on online platforms rather than by the brands themselves. This authentic content can appear across various channels such as social media, forums, blogs, review sites, and e-commerce platforms, often reflecting real-world experiences and opinions.",
+      "detailedDescription": "User Generated Content (UGC) refers to any form of content  -  including images, videos, text, reviews, and audio  -  that has been created and publicly shared by users, customers, or fans on online platforms rather than by the brands themselves. This authentic content can appear across various channels such as social media, forums, blogs, review sites, and e-commerce platforms, often reflecting real-world experiences and opinions.",
       "examples": [
         "Customer reviews and star ratings left on an e-commerce product page like Amazon or Trustpilot",
         "Instagram posts from users showcasing how they style a clothing brand's latest collection, often using a specific hashtag",
@@ -1719,9 +1719,9 @@ export const ecommerceTerms = [
     "seoData": {
       "detailedDescription": "A Value Proposition is a clear, concise statement that articulates the unique value a company's product or service delivers to its target customers. It explains why a customer should choose that specific offering over competitors by highlighting the distinct benefits, solving particular problems, and outlining the tangible gains the customer can expect. It's essentially a promise of what value will be delivered, communicated, and acknowledged.",
       "examples": [
-        "\"Slack: Where work happens. Faster, better, and more organized.\" — emphasizing efficiency and order for teams",
-        "\"Salesforce: The #1 AI CRM for every business.\" — highlighting leadership and advanced technology for customer relationship management",
-        "\"FedEx: When it absolutely, positively has to be there overnight.\" — promising speed, reliability, and urgency in package delivery."
+        "\"Slack: Where work happens. Faster, better, and more organized.\"  -  emphasizing efficiency and order for teams",
+        "\"Salesforce: The #1 AI CRM for every business.\"  -  highlighting leadership and advanced technology for customer relationship management",
+        "\"FedEx: When it absolutely, positively has to be there overnight.\"  -  promising speed, reliability, and urgency in package delivery."
       ],
       "relatedTerms": [
         "Unique Selling Proposition (USP)",
@@ -1736,7 +1736,7 @@ export const ecommerceTerms = [
     "slug": "viral-marketing",
     "definition": "A business strategy that uses existing social networks to promote a product.",
     "seoData": {
-      "detailedDescription": "Viral Marketing is a business strategy that leverages existing social networks to rapidly spread information about a product, service, or brand, often in an exponential fashion, akin to how a virus spreads. It relies on compelling, highly shareable content—such as videos, images, or articles—that people are eager to pass along to their friends, family, and colleagues, thereby generating widespread awareness and excitement organically.",
+      "detailedDescription": "Viral Marketing is a business strategy that leverages existing social networks to rapidly spread information about a product, service, or brand, often in an exponential fashion, akin to how a virus spreads. It relies on compelling, highly shareable content - such as videos, images, or articles - that people are eager to pass along to their friends, family, and colleagues, thereby generating widespread awareness and excitement organically.",
       "examples": [
         "The \"Ice Bucket Challenge\" for ALS awareness, which rapidly spread across social media platforms through nominations and video sharing",
         "Dollar Shave Club's original humorous YouTube commercial that garnered millions of views and led to a surge in subscriptions due to its unexpected and witty messaging",

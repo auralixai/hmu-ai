@@ -1,6 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Book } from "lucide-react";
 import { dictionaries, dictionaryMetadata, getDictionaryTerms } from "../../../data/dictionaries";
+
+export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
+  const resolvedParams = await params;
+  const metadata = dictionaryMetadata[resolvedParams.category];
+  if (!metadata) return { title: "Library" };
+  return {
+    title: metadata.title,
+    description: metadata.description,
+    alternates: { canonical: `/library/${resolvedParams.category}` },
+  };
+}
 
 export async function generateStaticParams() {
   return Object.keys(dictionaries).map((category) => ({

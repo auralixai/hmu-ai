@@ -1,6 +1,16 @@
 import { NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
+// Plans stay in this file so the amounts are not lost.
+// The site does not link to checkout. Displayed prices and these amounts
+// disagreed, and Danny has not confirmed what to charge.
+// blueprint: 9700 ($97 one-time)
+// core: 250000 ($2,500 one-time). The old page showed $3,000/mo.
+// fractional: 500000 ($5,000/month). The old page showed $7,500/mo.
+// workshop: 99700 ($997 one-time)
+// Set CHECKOUT_ENABLED=true only after Danny confirms these amounts.
+const CHECKOUT_ENABLED = process.env.CHECKOUT_ENABLED === "true";
+
 const plans: Record<string, any> = {
   blueprint: {
     name: 'The AI Sales Blueprint',
@@ -26,6 +36,16 @@ const plans: Record<string, any> = {
 };
 
 export async function POST(req: Request) {
+  if (!CHECKOUT_ENABLED) {
+    return NextResponse.json(
+      {
+        error:
+          "Checkout is paused until Danny confirms pricing. Apply at /contact.",
+      },
+      { status: 403 },
+    );
+  }
+
   try {
     const { planId } = await req.json();
     const plan = plans[planId];
@@ -59,8 +79,8 @@ export async function POST(req: Request) {
         },
       ],
       mode: plan.mode,
-      success_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/?success=true`,
-      cancel_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/`,
+      success_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/checkout/success`,
+      cancel_url: `${process.env.NEXT_PUBLIC_BASE_URL || 'https://hmu.ai'}/pricing`,
     });
 
     return NextResponse.json({ url: session.url });

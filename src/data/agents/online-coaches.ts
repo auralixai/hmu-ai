@@ -1022,7 +1022,7 @@ export const onlinecoachesAgents: AgentUseCase[] = [
         },
         {
           "question": "How often can I run this report?",
-          "answer": "You can run this report as frequently as needed—daily, weekly, monthly, or quarterly—to continuously monitor transaction fees and identify cost-saving opportunities in real-time or as part of your regular financial review."
+          "answer": "You can run this report as frequently as needed - daily, weekly, monthly, or quarterly - to continuously monitor transaction fees and identify cost-saving opportunities in real-time or as part of your regular financial review."
         }
       ]
     }

@@ -922,7 +922,7 @@ export const aiTerms = [
     "slug": "human-in-the-loop-hitl",
     "definition": "A model of interaction where a human defines, checks, and improves the output of an AI system.",
     "seoData": {
-      "detailedDescription": "Human-in-the-loop (HITL) is a model of interaction where human intelligence and expertise are intentionally integrated into an artificial intelligence system or workflow. This paradigm acknowledges that while AI systems excel at processing vast amounts of data and identifying patterns, there are critical situations—such as handling ambiguous data, making nuanced decisions, or addressing ethical dilemmas—where human oversight, refinement, or final judgment is indispensable.",
+      "detailedDescription": "Human-in-the-loop (HITL) is a model of interaction where human intelligence and expertise are intentionally integrated into an artificial intelligence system or workflow. This paradigm acknowledges that while AI systems excel at processing vast amounts of data and identifying patterns, there are critical situations - such as handling ambiguous data, making nuanced decisions, or addressing ethical dilemmas - where human oversight, refinement, or final judgment is indispensable.",
       "examples": [
         "Content moderation platforms where AI flags potentially inappropriate content, and human moderators make final decisions",
         "Autonomous vehicles requesting human intervention when encountering unfamiliar or high-risk scenarios",
@@ -1552,7 +1552,7 @@ export const aiTerms = [
     "slug": "sentiment-analysis",
     "definition": "The use of natural language processing to identify and extract subjective information in source materials.",
     "seoData": {
-      "detailedDescription": "Sentiment analysis, also known as opinion mining, is a specialized application of natural language processing (NLP) that aims to identify and extract subjective information from text, specifically determining the emotional tone and polarity of the content. This involves classifying whether the expressed sentiment in a piece of text—such as a review, social media post, or email—is positive, negative, or neutral. More advanced sentiment analysis can also detect specific emotions like joy, anger, sadness, or fear, and identify the intensity of these sentiments.",
+      "detailedDescription": "Sentiment analysis, also known as opinion mining, is a specialized application of natural language processing (NLP) that aims to identify and extract subjective information from text, specifically determining the emotional tone and polarity of the content. This involves classifying whether the expressed sentiment in a piece of text - such as a review, social media post, or email - is positive, negative, or neutral. More advanced sentiment analysis can also detect specific emotions like joy, anger, sadness, or fear, and identify the intensity of these sentiments.",
       "examples": [
         "Monitoring social media mentions of a product to gauge public perception and identify potential issues",
         "Analyzing customer reviews and feedback for common complaints or praises about a service",
@@ -1570,7 +1570,7 @@ export const aiTerms = [
     "slug": "singularity",
     "definition": "A hypothetical point in time at which technological growth becomes uncontrollable and irreversible, resulting in unfathomable changes to human civilization.",
     "seoData": {
-      "detailedDescription": "The Singularity refers to a hypothetical future point in time at which technological growth becomes uncontrollable and irreversible, resulting in unfathomable changes to human civilization. This concept is often linked to the emergence of superintelligence—artificial intelligence that far surpasses human intellectual capability and capacity for innovation. Proponents suggest that once such an intelligence arises, it could recursively improve itself at an accelerating rate, leading to an intelligence explosion and technological advancements that quickly outstrip human comprehension and control.",
+      "detailedDescription": "The Singularity refers to a hypothetical future point in time at which technological growth becomes uncontrollable and irreversible, resulting in unfathomable changes to human civilization. This concept is often linked to the emergence of superintelligence - artificial intelligence that far surpasses human intellectual capability and capacity for innovation. Proponents suggest that once such an intelligence arises, it could recursively improve itself at an accelerating rate, leading to an intelligence explosion and technological advancements that quickly outstrip human comprehension and control.",
       "examples": [
         "A superintelligent AI designs a new, even more intelligent AI, triggering a rapid, exponential increase in cognitive power that humans cannot follow",
         "Breakthroughs in nanotechnology and genetic engineering become so advanced that they reshape physical reality and human biology on a fundamental level",
